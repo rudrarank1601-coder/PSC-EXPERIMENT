@@ -1,6 +1,10 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 #include <string.h>
 
+// Structure to store product details
 struct product
 {
     int id;
@@ -13,9 +17,11 @@ int main()
     struct product p[10], temp;
     int n, i, j;
 
+    // Get number of products
     printf("Enter number of products: ");
     scanf("%d", &n);
 
+    // Input details for each product
     for(i = 0; i < n; i++)
     {
         printf("\nEnter product ID: ");
@@ -28,27 +34,7 @@ int main()
         scanf("%f", &p[i].price);
     }
 
+    // Sort products alphabetically by name
     for(i = 0; i < n - 1; i++)
     {
-        for(j = i + 1; j < n; j++)
-        {
-            if(strcmp(p[i].name, p[j].name) > 0)
-            {
-                temp = p[i];
-                p[i] = p[j];
-                p[j] = temp;
-            }
-        }
-    }
-
-    printf("\nProducts in Alphabetical Order:\n");
-    printf("\nID\tName\tPrice\n");
-
-    for(i = 0; i < n; i++)
-    {
-        printf("%d\t%s\t%.2f\n",
-        p[i].id, p[i].name, p[i].price);
-    }
-
-    return 0;
-}
+        for(j = i +

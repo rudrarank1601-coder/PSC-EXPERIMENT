@@ -1,12 +1,17 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 
 int main()
 {
     int n;
 
+    // Get number from user
     printf("Enter a number: ");
     scanf("%d", &n);
 
+    // Check if zero, positive, or negative
     if(n == 0)
     {
         printf("Number is Zero");

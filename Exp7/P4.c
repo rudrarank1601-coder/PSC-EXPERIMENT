@@ -1,20 +1,27 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 
+// Function for addition
 void addition(float a, float b)
 {
     printf("Addition = %.2f\n", a + b);
 }
 
+// Function for subtraction
 void subtraction(float a, float b)
 {
     printf("Subtraction = %.2f\n", a - b);
 }
 
+// Function for multiplication
 void multiplication(float a, float b)
 {
     printf("Multiplication = %.2f\n", a * b);
 }
 
+// Function for division
 void division(float a, float b)
 {
     if(b != 0)
@@ -25,15 +32,3 @@ void division(float a, float b)
 
 int main()
 {
-    float a, b;
-
-    printf("Enter two numbers: ");
-    scanf("%f %f", &a, &b);
-
-    addition(a, b);
-    subtraction(a, b);
-    multiplication(a, b);
-    division(a, b);
-
-    return 0;
-}

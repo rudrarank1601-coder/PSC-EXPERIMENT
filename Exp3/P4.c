@@ -1,3 +1,6 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 
 int main()
@@ -5,6 +8,7 @@ int main()
     float a, b;
     char op;
 
+    // Get inputs from user
     printf("Enter first number: ");
     scanf("%f", &a);
 
@@ -14,6 +18,7 @@ int main()
     printf("Enter second number: ");
     scanf("%f", &b);
 
+    // Perform calculation based on operator
     switch(op)
     {
         case '+':

@@ -1,5 +1,9 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 
+// Function to sort array in ascending order (Bubble Sort)
 void sort(int a[], int n)
 {
     int i, j, temp;
@@ -22,17 +26,21 @@ int main()
 {
     int a[100], n, i;
 
+    // Get number of elements
     printf("Enter number of elements: ");
     scanf("%d", &n);
 
+    // Read array elements
     printf("Enter elements:\n");
     for(i = 0; i < n; i++)
     {
         scanf("%d", &a[i]);
     }
 
+    // Call sort function
     sort(a, n);
 
+    // Print sorted array
     printf("Numbers in ascending order:\n");
     for(i = 0; i < n; i++)
     {

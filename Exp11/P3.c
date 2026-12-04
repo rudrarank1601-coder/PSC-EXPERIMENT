@@ -1,3 +1,6 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 
 int main()
@@ -6,49 +9,10 @@ int main()
     int i, j;
     int *p1, *p2, *p3;
 
+    // Initialize pointers to the base addresses of the matrices
     p1 = &a[0][0];
     p2 = &b[0][0];
     p3 = &c[0][0];
 
-    printf("Enter first matrix:\n");
-
-    for(i = 0; i < 3; i++)
-    {
-        for(j = 0; j < 3; j++)
-        {
-            scanf("%d", (p1 + i*3 + j));
-        }
-    }
-
-    printf("Enter second matrix:\n");
-
-    for(i = 0; i < 3; i++)
-    {
-        for(j = 0; j < 3; j++)
-        {
-            scanf("%d", (p2 + i*3 + j));
-        }
-    }
-
-    for(i = 0; i < 3; i++)
-    {
-        for(j = 0; j < 3; j++)
-        {
-            *(p3 + i*3 + j) =
-            *(p1 + i*3 + j) + *(p2 + i*3 + j);
-        }
-    }
-
-    printf("\nAddition of two matrices:\n");
-
-    for(i = 0; i < 3; i++)
-    {
-        for(j = 0; j < 3; j++)
-        {
-            printf("%d\t", *(p3 + i*3 + j));
-        }
-        printf("\n");
-    }
-
-    return 0;
-}
+    // Read first 3x3 matrix using pointer arithmetic
+    printf("Enter first matrix:\

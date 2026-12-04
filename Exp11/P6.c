@@ -1,5 +1,9 @@
+// Rudra rank
+// it 117
+
 #include <stdio.h>
 
+// Structure to store student details
 struct student
 {
     char name[50];
@@ -13,33 +17,17 @@ int main()
     struct student *p;
     int n, i, max = 0;
 
+    // Initialize pointer to the base address of the student array
     p = s;
 
+    // Get number of students
     printf("Enter number of students: ");
     scanf("%d", &n);
 
+    // Input student details using pointer arithmetic and find highest percentage
     for(i = 0; i < n; i++)
     {
         printf("\nEnter student name: ");
         scanf("%s", (p+i)->name);
 
         printf("Enter student ID: ");
-        scanf("%d", &(p+i)->id);
-
-        printf("Enter percentage: ");
-        scanf("%f", &(p+i)->per);
-
-        if((p+i)->per > (p+max)->per || i == 0)
-        {
-            max = i;
-        }
-    }
-
-    printf("\nStudent with Highest Percentage:\n");
-
-    printf("Name = %s\n", (p+max)->name);
-    printf("ID = %d\n", (p+max)->id);
-    printf("Percentage = %.2f", (p+max)->per);
-
-    return 0;
-}
